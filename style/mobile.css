@@ -1,0 +1,404 @@
+@media (max-width: 1670px) {
+    .partnerImg{
+        right: 4%;
+    }
+}
+@media (max-width: 1620px) {
+    .partnerImg{
+        right: 2%;
+    }
+}
+@media (max-width: 1470px) {
+    .partnerImg{
+        right: 0%;
+    }
+}
+
+
+@media (max-width: 1330px) {
+    .headerBlock{
+        padding: 10px;
+    }
+    .mainText{
+        padding: 10px;
+    }
+    .blockCard{
+        padding: 10px;
+    }
+    .blockCards{
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        padding-top: 50px;
+    }
+    .laboratoriesCard{
+        padding: 10px;
+    }
+    .navLick{
+        font-size: 12px;
+    }
+    .btnNav{
+        width: 11%;
+    }
+    .brnNavText{
+        font-size: 12px;
+    }
+    .campusBlock{
+        padding: 10px;
+    }
+    .partnerTextMain{
+        padding: 10px;
+    }
+    .partnerCard{
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+    }
+    .partnerImg{
+        display: none;
+    }
+    .applyLine{
+        display: none;
+    }
+    .blockEclips{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+    }
+    .applyBlockBtn{
+        padding: 10px;
+    }
+    .newsHead{
+        padding: 10px;
+    }
+    .newsBlock{
+        padding: 10px;
+    }
+    .footerHead{
+        padding: 10px;
+    }
+    .footerBottom{
+        padding: 10px;
+    }
+    .blockNavAling{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .blockCamusUl ul{
+        padding: 13px;
+    }
+}
+
+
+@media (max-width: 1100px) {
+    .blockNav{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .navBlock{
+        position: relative;
+    }
+}
+
+@media (max-width: 890px) {
+    .blockFactult img {
+        display: none;
+    }
+    .navBlock{
+        position: relative;
+    }
+    .footerHead img{
+        display: none;
+    }
+    .laboratoriesText{
+        padding: 10px;
+    }
+    .textEducation{
+        padding: 10px;
+    }
+    .choiceText{
+        padding: 10px;
+    }
+    .blockMain img{
+        display: none;
+    }
+    .menu{
+        display: none;
+    }
+    .blockFacult{
+        display: flex;
+        justify-content: center;
+    }
+    .blockCard{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .alingFacultText{
+        padding: 18px;
+    }
+    .arrow{
+        display: none;
+    }
+    .blockCards{
+        padding-top: 80px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+@media (max-width: 795px) {
+    .laboratoriesCardItem{
+        width: 45%;
+    }
+}
+
+
+@media (max-width: 530px) {
+    .textEducation{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+    .partnerCardItem img{
+        width: 90%;
+    }
+    .appleMainText{
+        padding: 10px;
+    }
+    .educationBlockBtn{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-direction: column;
+    }
+    .educationCardText{
+        display: flex;
+        flex-direction: column;
+    }
+    .educationCardText{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .laboratoriesCardItem{
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 440px) {
+    .blockNav{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .blockNavAling{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .blockMain img{
+        display: none;
+    }
+    .menu{
+        display: none;
+    }
+    .laboratoriesText{
+        font-size: 25px;
+        padding: 10px;
+    }
+    .appleMainText{
+        padding: 10px;
+    }
+    .hamburger{
+        display: block;
+    }
+    .mainButton{
+        display: flex;
+        justify-content: center;
+    }
+    .blockFactult img {
+    display: none;
+    }
+    .mainBlockTitleText{
+        font-size: 30px;
+    }
+    .logoText{
+        font-size: 14px;
+    }
+    .mainText{
+        padding: 10px;
+    }
+    .alingFacultText{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+    }
+    ul{
+        font-size: 10px;
+    }
+    .blockFacult{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 4px;
+    }
+    .blockInfo{
+        border: 1px solid rgba(224, 231, 255, 1);
+        border-radius: 16px;
+        text-align: center;
+        padding: 1px 5px 5px 4px;
+    }
+    .blockCard{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .blockCards{
+        padding: 48px 9px 0 9px;
+        gap: 15px;
+    }
+    .educationBtnArrow{
+        width: 100px;
+        padding: 10px;
+    }
+    .educationCardText{
+        display: flex;
+        flex-direction: column;
+    }
+    .textEducation{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 10px;
+    }
+    .choiceText{
+        padding: 10px;
+    }
+    .alingFacultText ul{
+        padding: 17px;
+    }
+
+    .arrow{
+        display: none;
+    }
+    .cadrBlock{
+        padding: 15px;
+        width: 38%;
+    }
+    .blockInfoTextAbout{
+        font-size: 12px;
+    }
+    .educationBlockBtn{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .laboratoriesCard{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+    .laboratoriesCardItem{
+        width: 85%;
+    }
+    .campusImg{
+        display:none;
+    }
+    .blockCamus{
+        width: 100%;
+        padding: 10px;
+    }
+    .blockCamus ul {
+        padding: 13px;
+    }
+
+    .img{
+        display: none;
+    }
+    .partnerTextMain{
+        text-align: center;
+    }
+    .partnerCardItem{
+        width: 30%;
+    }
+    .partnerCard{
+        align-items: center;
+        display: flex;
+        justify-content: center;
+    }
+    .partnerCardItem img {
+        width: 90%;
+    }
+    .applyLine{
+        display: none;
+    }
+    .blockEclips{
+        display: flex;
+        gap: 26px;
+    }
+    .blockEclipsText{
+        padding-top: 20px;
+    }
+    .applyBlockBtn{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 60%;
+        margin: 0 auto;
+    }
+    .newsHeadBtn{
+        padding: 1px;
+        width: 40%;
+        height: 49px;
+    }
+    .newsHeadBtnText{
+        font-size: 15px;
+    }
+    .newsBlock{
+        display: flex;
+        justify-content: center;
+    }
+    .footerHead img{
+        display: none;
+    }
+    .footerHead{
+        padding: 10px;
+    }
+    .footerInfo{
+        padding: 10px;
+    }
+    .secondFooterBlock{
+        padding: 10px;
+    }
+    .applyBlockItem{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 18px;
+    }
+}
+
+@media (max-width: 350px){
+    .applyBlockItem{
+        width: 82%;
+    }
+    .applyBlockBtn{
+        margin-left: 60px;
+    }
+}

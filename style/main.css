@@ -1,0 +1,1027 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    vertical-align: baseline;
+}
+#about, #why, #programs, #labs, #campus, #partners, #admission, #news, #contacts {
+    scroll-margin-top: 100px;
+}
+html {
+    scroll-behavior: smooth;
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('Inter/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype-variations');
+    src: url('Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+    font-weight: 100 900; /* Диапазон весов */
+    font-stretch: 75% 125%; /* Диапазон ширины */
+    font-style: normal;
+    font-display: swap;
+}
+
+.blockNav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.navLink {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.navLink:hover {
+    background: #f0f0f0;
+    color: #007bff;
+}
+
+.content-section {
+    padding: 80px 0;
+    min-height: 100vh;
+    scroll-margin-top: 20px;
+}
+
+
+.main{
+    position: relative;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.mainAling{
+    position: relative;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 400;
+}
+
+.headerBlock{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0 20px 0;
+}
+.menuBlocks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.blockLogo{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.headerBtn{
+    background: rgba(215, 232, 255, 1);
+    border-radius: 12px;
+    border: none;
+    padding: 10px;
+cursor: pointer;
+}
+.headerBtnText{
+    font-family: "Inter", sans-serif;
+    color: rgba(0, 62, 151, 1);
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+header{
+    background: rgba(0, 32, 79, 1);
+    font-family: 'Inter', sans-serif;
+}
+
+.menu{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.logoText{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+
+.hamburger {
+    position: relative;
+    width: 24px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.hamburgerLine {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: rgba(215, 232, 255, 1);
+    transform: translateY(-50%);
+    transition: all 0.3s ease;
+}
+
+.hamburgerLine::before,
+.hamburgerLine::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: rgba(215, 232, 255, 1);
+    transition: all 0.3s ease;
+}
+
+.hamburgerLine::before {
+    top: -6px;
+}
+
+.hamburgerLine::after {
+    bottom: -6px;
+}
+
+.mainSection{
+    background: linear-gradient(270deg, #073E9E 0%, #002B70 74.03%);
+    padding-bottom: 4%;
+}
+.blockMain{
+    padding-top: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.mainText{
+    max-width: 756px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.mainBlockDescriptionText{
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 1);
+}
+.mainBlockTitleText{
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+    line-height: 48px;
+    color: rgba(255, 255, 255, 1);
+    letter-spacing: -1.2px;
+}
+.mainBlockTopicText{
+    font-family: "Inter", sans-serif;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+}
+.mainButton{
+    display: flex;
+    gap: 16px;
+    padding-top: 5%;
+}
+
+.addBtn{
+    background: rgba(215, 232, 255, 1);
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    cursor: pointer;
+}
+.textAddBtn{
+    font-family: "Inter", sans-serif;
+    color: rgba(0, 62, 151, 1);
+    line-height: 20px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.downloadBtn{
+    border: 1px solid rgba(215, 232, 255, 1);
+    background: transparent;
+    border-radius: 12px;
+    padding: 12px;
+    cursor: pointer;
+}
+.textDownloadBtn{
+    font-family: "Inter", sans-serif;
+    color: rgba(255, 255, 255, 1);
+    line-height: 20px;
+    font-weight: 600;
+    font-size: 13px;
+}
+.navBlock{
+    background: rgba(246, 248, 255, 1);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.blockNav{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+}
+.blockNavAling {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+.navLick{
+    color: rgba(0, 62, 151, 1);
+    font-family: "Inter", sans-serif;
+    border: 1px solid rgba(217, 217, 217, 1);
+    border-radius: 50px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+}
+ul {
+    list-style: none;
+    padding-left: 0;
+    font-size: 20px;
+}
+
+ul li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 4px;
+    line-height: 1.5;
+    font-size: 20px;
+}
+
+ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 1px;
+    color: rgba(79, 70, 229, 1);
+    font-size: 2rem;
+    line-height: 1;
+}
+.btnNav{
+background: rgba(0, 62, 151, 1);
+border: none;
+border-radius: 12px;
+padding: 10px;
+cursor: pointer;
+width: 111px;
+}
+.brnNavText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 600;
+font-size: 12px;
+line-height: 20px;
+}
+.mainFacult{
+position: relative;
+max-width: 1300px;
+margin: 0 auto;
+}
+
+.blockFacultet{
+padding-top: 3%;
+}
+.blockFactult{
+display: flex;
+flex-direction: row;
+gap: 6%;
+padding-bottom: 10%;
+}
+.fucultTextTitle{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 600;
+line-height: 36px;
+font-size: 38px;
+padding-bottom: 10px;
+}
+.fucultAboutTitle{
+color:rgba(75, 85, 99, 1);
+font-family: "Inter", sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+}
+ul{
+font-size: 2rem;
+align-items: center;
+}
+li{
+color: rgba(79, 70, 229, 1);
+margin-bottom: 10px;
+}
+li span{
+color: rgba(55, 65, 81, 1);
+font-family: "Inter", sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+}
+
+.alingFacultText{
+display: flex;
+flex-direction: column;
+gap: 16px;
+}
+
+.facultBlock{
+display: flex;
+flex-direction: column;
+gap: 16px;
+}
+.faculBlockTitle{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+.blockFacult{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-between;
+gap:34px;
+padding-top: 14%;
+}
+
+.blockInfo{
+border: 1px solid rgba(224, 231, 255, 1);
+border-radius: 16px;
+text-align: center;
+padding:1px 15px 22px 25px;
+    width: 266px;
+
+}
+.blockInfoTextTitle{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 800;
+font-size: 36px;
+line-height: 80px;
+}
+.blockInfoTextAbout{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+}
+
+.choice{
+background: linear-gradient(180deg, #FFFFFF 0%, #C8DFFF 97.07%);
+
+}
+.choiceText{
+color: rgba(0, 62, 151, 1);
+font-family: "Inter", sans-serif;
+font-weight: 800;
+font-size: 36px;
+line-height: 36px;
+}
+
+.blockCard{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+padding-top: 7%;
+}
+.card{
+border: 1px solid rgba(224, 231, 255, 1);
+background: rgba(255, 255, 255, 1);
+border-radius: 16px;
+width: 252px;
+height: 231px;
+align-items: center;
+display: flex;
+flex-direction: column;
+padding: 9px;
+justify-content: center;
+gap: 16px;
+margin-bottom: 10%;
+}
+.cardTextTitle{
+font-family: "Inter", sans-serif;
+color: rgba(0, 62, 151, 1);
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+text-align: center;
+}
+.cardTextAbout{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 400;
+font-size: 13px;
+line-height: 20px;
+text-align: center;
+}
+
+.textEducation{
+display: flex;
+flex-direction: row;
+align-items: baseline;
+gap: 10%;
+margin-top: 5%;
+}
+
+.titleTextEducation{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 800;
+font-size: 36px;
+line-height: 36px;
+}
+
+.aboutTextEducation{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+}
+
+
+.cadrBlock{
+border: 1px solid rgba(224, 231, 255, 1);
+border-radius: 16px;
+padding: 16px;
+width: 45%;
+}
+
+.educationTextTitle{
+font-family: "Inter", sans-serif;
+color:rgba(15, 23, 42, 1);
+font-weight: 600;
+font-size: 24px;
+line-height: 28px;
+}
+.educationCardText{
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 16px;
+}
+.educationTextAbout{
+font-family: "Inter", sans-serif;
+border: 1px solid rgba(199, 210, 254, 1);
+border-radius: 16px;
+font-size: 11px;
+line-height: 16px;
+font-weight: 600;
+padding: 4px 4px 3px 4px;
+color: rgba(0, 62, 151, 1);
+}
+.educationCardTitleBlock{
+padding-top: 15px;
+}
+
+.educationTitleBlockText{
+font-family: "Inter", sans-serif;
+color:rgba(75, 85, 99, 1);
+}
+.arrow{
+border: 1px solid rgba(224, 231, 255, 1);
+border-radius:100%;
+background: white;
+padding: 6px;
+}
+.educationBtnArrow{
+background: rgba(0, 62, 151, 1);
+border: none;
+padding: 4px 12px 4px 14px;
+border-radius: 12px;
+display: flex;
+align-items: center;
+gap: 46px;
+cursor: pointer;
+}
+.educationBtnLearn{
+color:rgba(30, 41, 59, 1);
+padding: 10px;
+border-radius: 15px;
+border: 1px solid rgba(203, 213, 225, 1);
+background: transparent;
+font-family: 'Inter', sans-serif;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+cursor: pointer;
+}
+.arrowText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+}
+
+.educationBlockBtn{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+padding-top: 15px;
+}
+
+.blockCards{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+gap: 50px;
+padding-top: 5%;
+}
+
+.laboratories{
+margin-top: 5%;
+}
+
+.laboratoriesText{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 800;
+font-size: 36px;
+line-height: 36px;
+padding-bottom: 4%;
+}
+
+.laboratoriesCardText{
+padding: 25px;
+display: flex;
+flex-direction: column;
+gap: 16px;
+}
+.laboratoriesCard{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+
+.laboratoriesCardItem{
+border: 1px solid rgba(224, 231, 255, 1);
+border-radius: 16px;
+display: flex;
+flex-direction: column;
+gap: 16px;
+width: 30%;
+}
+.laboratoriesImg{
+border-radius:16px 16px 0 0;
+}
+.laboratoriesItemTitle{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+}
+.laboratoriesItemAbout{
+font-family: "Inter", sans-serif;
+color:rgba(75, 85, 99, 1);
+font-weight: 400;
+font-size: 12.7px;
+line-height: 20px;
+}
+.Campus{
+background: linear-gradient(180deg, #FFFFFF 0%, #C4DDFF 100%);
+margin-top: 5%;
+padding-bottom: 12px;
+}
+
+.blockCamus{
+width: 47%;
+}
+.blockCamusUl{
+padding-top: 20%;
+}
+
+.blockCamusText{
+display: flex;
+flex-direction: column;
+gap:50px;
+padding-top: 7%;
+}
+
+.campusMainText{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 800;
+font-size: 36px;
+line-height: 36px;
+}
+.campusAboutText{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+}
+.campusImg{
+width:43%;
+height:47%;
+}
+.campusBlock{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+
+.partners{
+
+}
+.partnerImg{
+position: absolute;
+left: 60%;
+top: 50px;
+}
+.partnerHeader{
+padding-top: 10%;
+}
+.partnerTextMain{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 800;
+font-size: 36px;
+line-height: 36px;
+}
+.partnerCard{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+gap: 25px;
+padding-top: 6%;
+}
+.img{
+position: relative;
+
+}
+.partnerCardItem{
+background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+padding: 26px 19px 29px 11px;
+border-radius: 12px;
+align-items: center;
+display: flex;
+justify-content: center;
+width: 20%;
+border: 1px solid rgba(229, 231, 235, 1);
+}
+
+.apply{
+background: linear-gradient(180deg, #FFFFFF 0%, #BFD9FF 100%);
+margin-top: 4%;
+}
+.appleMainText{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 800;
+font-size: 38px;
+line-height: 36px;
+}
+.eclips{
+background: rgba(0, 62, 151, 1);
+padding: 20px;
+border-radius: 50px;
+width: 52px;
+height: 52px;
+align-items: center;
+display: flex;
+justify-content: center;
+}
+.blockEclips{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-between;
+padding-top: 7%;
+}
+.applyLine{
+height: 2px;
+width: 91px;
+background: rgba(0, 62, 151, 1);
+margin-top: 10%;
+}
+.applyLineTwo{
+height: 2px;
+width: 91px;
+background: rgba(0, 62, 151, 1);
+margin: 41px 11px 4px 31px;
+}
+.blockEclipsText{
+display: flex;
+flex-direction: row;
+
+}
+.eclipsBlockMain{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.appleTextAbout{
+font-family: "Inter", sans-serif;
+color:rgba(75, 85, 99, 1);
+font-weight: 400;
+font-size: 13px;
+width: 369px;
+line-height: 20px;
+align-items: center;
+text-align: center;
+}
+.blockEclipsTwo{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-left: 12px;
+gap: 120px;
+}
+.eclipsText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 400;
+font-size: 24px;
+line-height: 24px;
+}
+.applyTextTitle{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 600;
+font-size: 16px;
+line-height: 36px;
+}
+.appleDocsText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 600;
+font-size: 12px;
+line-height: 20px;
+
+}
+
+.appleDocs{
+background: rgba(0, 62, 151, 1);
+border: none;
+border-radius: 12px;
+padding: 9px 27px 9px 25px;
+cursor: pointer;
+}
+
+.applyCalculateText{
+font-family: "Inter", sans-serif;
+color:rgba(30, 41, 59, 1);
+font-weight: 600;
+font-size: 12px;
+line-height: 20px;
+}
+.applyCalculate{
+border-radius: 12px;
+border: 1px solid rgba(0, 62, 151, 1);
+background: transparent;
+padding: 9px 27px 9px 25px;
+cursor: pointer;
+}
+
+.applyQuestion{
+border-radius: 12px;
+border: 1px solid rgba(0, 62, 151, 1);
+background: transparent;
+padding: 9px 27px 9px 25px;
+cursor: pointer;
+}
+.applyBlockBtn{
+display: flex;
+flex-direction: row;
+gap: 16px;
+padding-top: 5%;
+padding-bottom: 5%;
+}
+
+.applyQuestionText{
+font-family: "Inter", sans-serif;
+color:rgba(30, 41, 59, 1);
+font-weight: 600;
+font-size: 12px;
+line-height: 20px;
+}
+
+
+.news{
+margin-top: 5%;
+margin-bottom: 2%;
+}
+
+.newsHead{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+
+.newsHeadText{
+font-family: "Inter", sans-serif;
+color:rgba(0, 62, 151, 1);
+font-weight: 800;
+font-size: 36px;
+line-height: 36px;
+}
+
+.newsHeadBtn{
+border: 1px solid rgba(203, 213, 225, 1);
+background: transparent;
+padding: 9px 27px 9px 25px;
+cursor: pointer;
+border-radius: 12px;
+}
+.newsHeadBtnText{
+font-family: "Inter", sans-serif;
+color:rgba(30, 41, 59, 1);
+font-weight: 600;
+font-size: 14px;
+line-height: 20px;
+}
+
+.newsBlock{
+padding-bottom: 4%;
+padding-top: 2%;
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 35px;
+}
+.footer{
+background: rgba(0, 61, 151, 1);
+padding-bottom: 2%;
+}
+
+.footeMainText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight:8600;
+font-size: 36px;
+line-height: 36px;
+}
+.footeTitleText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+padding-top: 3%;
+}
+.footerPhone{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 400;
+font-size: 16px;
+letter-spacing: 0   ;
+line-height: 24px;
+}
+.phone{
+padding-top: 2%;
+}
+
+.mail{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 400;
+font-size: 16px;
+letter-spacing: 0   ;
+padding-top: 10px;
+line-height: 24px;
+}
+
+.adress{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 400;
+font-size: 16px;
+letter-spacing: 0;
+line-height: 24px;
+padding-top: 10px;
+}
+
+.footerHead{
+padding-top: 3%;
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+.footerBtn{
+display: flex;
+flex-direction: row;
+gap: 16px;
+padding-top: 5%;
+}
+.footerGetherBtn{
+border: 1px solid rgba(255, 255, 255, 1);
+background: transparent;
+padding: 9px 27px 9px 25px;
+cursor: pointer;
+border-radius: 12px;
+}
+.footerGetherBtnText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 600;
+font-size: 12px;
+line-height: 20px;
+}
+.footerBtnQustion{
+border: 1px solid rgba(255, 255, 255, 1);
+background: transparent;
+padding: 9px 27px 9px 25px;
+cursor: pointer;
+border-radius: 12px;
+}
+.addQuastion{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 600;
+font-size: 12px;
+line-height: 20px;
+}
+.lineFooter{
+width: 100%;
+height: 1px;
+border-bottom: 1px solid rgba(229, 231, 235, 1);
+display: block;
+margin-top: 25px;
+margin-bottom: 25px;
+}
+.footerBottom{
+padding-top: 3%;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+
+.footerInfo{
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.footerInfoText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 400;
+font-size: 12px;
+line-height: 20px;
+}
+.secondFooterBlockText{
+font-family: "Inter", sans-serif;
+color:rgba(255, 255, 255, 1);
+font-weight: 400;
+font-size: 12px;
+line-height: 20px;
+text-align: end;
+}
+.secondFooterBlock{
+display: flex;
+flex-direction: column;
+align-items: end;
+justify-content: space-between;
+}
+.footorLogo{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 16px;
+}
+
+.footerAling{
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 12px;
+}
